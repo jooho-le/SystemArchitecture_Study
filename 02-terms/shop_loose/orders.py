@@ -4,5 +4,5 @@ from shop_loose import events
 
 def place_order(customer, book, qty, price):
     order = {"customer": customer, "book": book, "qty": qty, "price": price}
-    events.publish("OrderPlaced", order)
+    events.publish("OrderPlaced", order) ## 주문만 남김 
     return order
