@@ -23,3 +23,4 @@ def place_order(req):
     for rule in RULES:
         amount = rule(req, amount)
     return amount
+## 기본 가격을 계산하고 등록된 규칙을 실행할 뿐
